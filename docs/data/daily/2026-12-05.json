@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:26:22.199522+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 10,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50762585,
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "score": 856,
+          "created_at": "2026-12-04T16:00:11Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50762585",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50760520,
+          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "score": 588,
+          "created_at": "2026-12-04T13:35:38Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50760520",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50758376,
+          "title": "How I almost found the eMudhra d=4 Private Key",
+          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+          "score": 358,
+          "created_at": "2026-12-04T09:15:31Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50758376",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50767789,
+          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+          "score": 224,
+          "created_at": "2026-12-04T22:28:51Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50767789",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50763084,
+          "title": "The spectrum between coding and vibe coding",
+          "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+          "score": 183,
+          "created_at": "2026-12-04T16:33:53Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50763084",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50765708,
+          "title": "C64 3D first person game written in assembly by an LLM",
+          "url": "https://github.com/needlestack/lest-c64",
+          "score": 114,
+          "created_at": "2026-12-04T19:33:25Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50765708",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 6
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "stars_today": 694,
+          "total_stars": 339805,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "stars_today": 49,
+          "total_stars": 91117,
+          "language": "C++",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "stars_today": 231,
+          "total_stars": 17460,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "description": "",
+          "stars_today": 297,
+          "total_stars": 20544,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "Universidade-Livre/ciencia-da-computacao",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+          "stars_today": 59,
+          "total_stars": 21359,
+          "language": "",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "ravindu644/Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+          "stars_today": 135,
+          "total_stars": 3196,
+          "language": "Kotlin",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "stars_today": 28,
+          "total_stars": 7326,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "stars_today": 66,
+          "total_stars": 31501,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "stars_today": 279,
+          "total_stars": 21732,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 10,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 130
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 50762585,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 856,
+      "created_at": "2026-12-04T16:00:11Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50762585",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50760520,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "score": 588,
+      "created_at": "2026-12-04T13:35:38Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50760520",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50758376,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "score": 358,
+      "created_at": "2026-12-04T09:15:31Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50758376",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50767789,
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "score": 224,
+      "created_at": "2026-12-04T22:28:51Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50767789",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50763084,
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "score": 183,
+      "created_at": "2026-12-04T16:33:53Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50763084",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50765708,
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "score": 114,
+      "created_at": "2026-12-04T19:33:25Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50765708",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 694,
+      "total_stars": 339805,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars_today": 49,
+      "total_stars": 91117,
+      "language": "C++",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars_today": 231,
+      "total_stars": 17460,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "stars_today": 297,
+      "total_stars": 20544,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "stars_today": 59,
+      "total_stars": 21359,
+      "language": "",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "stars_today": 135,
+      "total_stars": 3196,
+      "language": "Kotlin",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars_today": 28,
+      "total_stars": 7326,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars_today": 66,
+      "total_stars": 31501,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars_today": 279,
+      "total_stars": 21732,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
