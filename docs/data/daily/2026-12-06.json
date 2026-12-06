@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:13:14.885698+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 10,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50774578,
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "score": 378,
+          "created_at": "2026-12-05T15:38:36Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50774578",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50777949,
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "score": 179,
+          "created_at": "2026-12-05T21:20:56Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50777949",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50780836,
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "score": 151,
+          "created_at": "2026-12-06T04:03:56Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50780836",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50773867,
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "score": 134,
+          "created_at": "2026-12-05T14:23:49Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50773867",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50773386,
+          "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff/",
+          "score": 102,
+          "created_at": "2026-12-05T13:36:57Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50773386",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 5
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "stars_today": 499,
+          "total_stars": 32144,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "stars_today": 81,
+          "total_stars": 24553,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "stars_today": 181,
+          "total_stars": 81337,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "stars_today": 1125,
+          "total_stars": 340699,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "stars_today": 307,
+          "total_stars": 91368,
+          "language": "C++",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "stars_today": 804,
+          "total_stars": 52320,
+          "language": "C++",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description": "LLM inference in C/C++",
+          "stars_today": 173,
+          "total_stars": 137746,
+          "language": "C++",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "stars_today": 274,
+          "total_stars": 21969,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "stars_today": 964,
+          "total_stars": 18490,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 10,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 126
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 50774578,
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 378,
+      "created_at": "2026-12-05T15:38:36Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50774578",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50777949,
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "score": 179,
+      "created_at": "2026-12-05T21:20:56Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50777949",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50780836,
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "score": 151,
+      "created_at": "2026-12-06T04:03:56Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50780836",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50773867,
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "score": 134,
+      "created_at": "2026-12-05T14:23:49Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50773867",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50773386,
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "score": 102,
+      "created_at": "2026-12-05T13:36:57Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50773386",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars_today": 499,
+      "total_stars": 32144,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars_today": 81,
+      "total_stars": 24553,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars_today": 181,
+      "total_stars": 81337,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 1125,
+      "total_stars": 340699,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars_today": 307,
+      "total_stars": 91368,
+      "language": "C++",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars_today": 804,
+      "total_stars": 52320,
+      "language": "C++",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "stars_today": 173,
+      "total_stars": 137746,
+      "language": "C++",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars_today": 274,
+      "total_stars": 21969,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars_today": 964,
+      "total_stars": 18490,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
