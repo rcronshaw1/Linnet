@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:15:55.131569+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 6,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50822944,
+          "title": "Why are we taking AI executives seriously?",
+          "url": "",
+          "score": 816,
+          "created_at": "2026-12-09T14:23:33Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50822944",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50828982,
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "score": 666,
+          "created_at": "2026-12-09T21:16:45Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50828982",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50823377,
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/",
+          "score": 572,
+          "created_at": "2026-12-09T14:59:58Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50823377",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50826435,
+          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "score": 433,
+          "created_at": "2026-12-09T18:24:12Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50826435",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50833479,
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "score": 386,
+          "created_at": "2026-12-10T04:24:35Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50833479",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50828791,
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "score": 247,
+          "created_at": "2026-12-09T21:02:22Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50828791",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50826406,
+          "title": "Proofs for Free",
+          "url": "https://elm-lang.org/news/proofs-for-free",
+          "score": 230,
+          "created_at": "2026-12-09T18:22:51Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50826406",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50823054,
+          "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+          "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+          "score": 117,
+          "created_at": "2026-12-09T14:33:33Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50823054",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50831582,
+          "title": "Oil Wells Hidden in Plain Sight in L.A",
+          "url": "https://lamag.com/technology/hidden-oil-wells/",
+          "score": 104,
+          "created_at": "2026-12-10T00:34:37Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50831582",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "stars_today": 845,
+          "total_stars": 21264,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "stars_today": 1750,
+          "total_stars": 15850,
+          "language": "Rust",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "stars_today": 438,
+          "total_stars": 35697,
+          "language": "JavaScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "stars_today": 4,
+          "total_stars": 1259,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "stars_today": 376,
+          "total_stars": 269951,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "stars_today": 2236,
+          "total_stars": 69193,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "stars_today": 1193,
+          "total_stars": 10619,
+          "language": "CSS",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "stars_today": 918,
+          "total_stars": 4147,
+          "language": "Rust",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "stars_today": 104,
+          "total_stars": 92053,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 6,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 118
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 50822944,
+      "title": "Why are we taking AI executives seriously?",
+      "url": "",
+      "score": 816,
+      "created_at": "2026-12-09T14:23:33Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50822944",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50828982,
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "score": 666,
+      "created_at": "2026-12-09T21:16:45Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50828982",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50823377,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "score": 572,
+      "created_at": "2026-12-09T14:59:58Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50823377",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50826435,
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "score": 433,
+      "created_at": "2026-12-09T18:24:12Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50826435",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50833479,
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "score": 386,
+      "created_at": "2026-12-10T04:24:35Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50833479",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50828791,
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "score": 247,
+      "created_at": "2026-12-09T21:02:22Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50828791",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50826406,
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "score": 230,
+      "created_at": "2026-12-09T18:22:51Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50826406",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50823054,
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "score": 117,
+      "created_at": "2026-12-09T14:33:33Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50823054",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50831582,
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "score": 104,
+      "created_at": "2026-12-10T00:34:37Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50831582",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars_today": 845,
+      "total_stars": 21264,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars_today": 1750,
+      "total_stars": 15850,
+      "language": "Rust",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars_today": 438,
+      "total_stars": 35697,
+      "language": "JavaScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars_today": 4,
+      "total_stars": 1259,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars_today": 376,
+      "total_stars": 269951,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars_today": 2236,
+      "total_stars": 69193,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars_today": 1193,
+      "total_stars": 10619,
+      "language": "CSS",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars_today": 918,
+      "total_stars": 4147,
+      "language": "Rust",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars_today": 104,
+      "total_stars": 92053,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
