@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T14:51:47.775502+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 7,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50847856,
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "score": 792,
+          "created_at": "2026-12-11T02:39:54Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50847856",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50852005,
+          "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "score": 770,
+          "created_at": "2026-12-11T12:28:05Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50852005",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50848787,
+          "title": "Is your son an open source AI hacker?",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "score": 741,
+          "created_at": "2026-12-11T05:00:21Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50848787",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50841026,
+          "title": "Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "score": 549,
+          "created_at": "2026-12-10T17:17:34Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50841026",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50847451,
+          "title": "Pretraining data can play a large role in misalignment",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "score": 217,
+          "created_at": "2026-12-11T01:42:06Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50847451",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50849320,
+          "title": "How to Make Real Pixel Art Games with AI",
+          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+          "score": 215,
+          "created_at": "2026-12-11T06:19:26Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50849320",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50842509,
+          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+          "url": "https://twitter.com/superalesha/status/2130956967006908910",
+          "score": 209,
+          "created_at": "2026-12-10T18:59:11Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50842509",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50846892,
+          "title": "Artex: AI autonomous penetration testing system",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "score": 179,
+          "created_at": "2026-12-11T00:31:36Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50846892",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50850418,
+          "title": "OpenFace – a permanent archive for open-source AI models",
+          "url": "https://openface.co/",
+          "score": 170,
+          "created_at": "2026-12-11T08:57:01Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50850418",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50840177,
+          "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+          "url": "",
+          "score": 144,
+          "created_at": "2026-12-10T16:14:23Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50840177",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 10
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "stars_today": 469,
+          "total_stars": 36288,
+          "language": "JavaScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "stars_today": 453,
+          "total_stars": 84640,
+          "language": "JavaScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "stars_today": 1555,
+          "total_stars": 22706,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "stars_today": 673,
+          "total_stars": 92718,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "KKKKhazix/khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+          "stars_today": 175,
+          "total_stars": 23364,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "stars_today": 1288,
+          "total_stars": 70420,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "stars_today": 213,
+          "total_stars": 1450,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "stars_today": 413,
+          "total_stars": 3237,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "stars_today": 24,
+          "total_stars": 9962,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 7,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 128
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 50847856,
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "score": 792,
+      "created_at": "2026-12-11T02:39:54Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50847856",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50852005,
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 770,
+      "created_at": "2026-12-11T12:28:05Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50852005",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50848787,
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 741,
+      "created_at": "2026-12-11T05:00:21Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50848787",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50841026,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 549,
+      "created_at": "2026-12-10T17:17:34Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50841026",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50847451,
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "score": 217,
+      "created_at": "2026-12-11T01:42:06Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50847451",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50849320,
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "score": 215,
+      "created_at": "2026-12-11T06:19:26Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50849320",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50842509,
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "score": 209,
+      "created_at": "2026-12-10T18:59:11Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50842509",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50846892,
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "score": 179,
+      "created_at": "2026-12-11T00:31:36Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50846892",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50850418,
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 170,
+      "created_at": "2026-12-11T08:57:01Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50850418",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50840177,
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "",
+      "score": 144,
+      "created_at": "2026-12-10T16:14:23Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50840177",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars_today": 469,
+      "total_stars": 36288,
+      "language": "JavaScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars_today": 453,
+      "total_stars": 84640,
+      "language": "JavaScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars_today": 1555,
+      "total_stars": 22706,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars_today": 673,
+      "total_stars": 92718,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "stars_today": 175,
+      "total_stars": 23364,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars_today": 1288,
+      "total_stars": 70420,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars_today": 213,
+      "total_stars": 1450,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars_today": 413,
+      "total_stars": 3237,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars_today": 24,
+      "total_stars": 9962,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
