@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:39:06.488370+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 8,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50927980,
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "",
+          "score": 925,
+          "created_at": "2026-12-16T23:44:46Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50927980",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50921547,
+          "title": "Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "score": 671,
+          "created_at": "2026-12-16T16:03:28Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50921547",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50921426,
+          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "score": 580,
+          "created_at": "2026-12-16T15:54:59Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50921426",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50917761,
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "score": 564,
+          "created_at": "2026-12-16T11:02:32Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50917761",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50921788,
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "url": "https://www.allstate.com/serviceupdate",
+          "score": 469,
+          "created_at": "2026-12-16T16:22:03Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50921788",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50921804,
+          "title": "AI undermines decades of research on effective problem solving",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "score": 435,
+          "created_at": "2026-12-16T16:23:17Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50921804",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50925298,
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "score": 275,
+          "created_at": "2026-12-16T20:07:25Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50925298",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50922254,
+          "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "score": 216,
+          "created_at": "2026-12-16T16:53:55Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50922254",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50927560,
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "url": "https://wisdomtable.ai/",
+          "score": 213,
+          "created_at": "2026-12-16T23:02:25Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50927560",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50921838,
+          "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+          "score": 204,
+          "created_at": "2026-12-16T16:24:50Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50921838",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 10
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "stars_today": 620,
+          "total_stars": 10370,
+          "language": "JavaScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "description": "A fast, native Microsoft Teams chat client.",
+          "stars_today": 825,
+          "total_stars": 2712,
+          "language": "Rust",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "stars_today": 2118,
+          "total_stars": 108927,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "stars_today": 753,
+          "total_stars": 71574,
+          "language": "HTML",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "stars_today": 1313,
+          "total_stars": 349902,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "stars_today": 2614,
+          "total_stars": 18220,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+          "stars_today": 523,
+          "total_stars": 1955,
+          "language": "C#",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "description": "Minecraft 26.3 rewritten in Rust.",
+          "stars_today": 1040,
+          "total_stars": 14935,
+          "language": "Rust",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "jamwithai/production-agentic-rag-course",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "description": "",
+          "stars_today": 173,
+          "total_stars": 11004,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 8,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 139
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 50927980,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "",
+      "score": 925,
+      "created_at": "2026-12-16T23:44:46Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50921547,
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 671,
+      "created_at": "2026-12-16T16:03:28Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50921547",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50921426,
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "score": 580,
+      "created_at": "2026-12-16T15:54:59Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50921426",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50917761,
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "score": 564,
+      "created_at": "2026-12-16T11:02:32Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50917761",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50921788,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "score": 469,
+      "created_at": "2026-12-16T16:22:03Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50921788",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50921804,
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 435,
+      "created_at": "2026-12-16T16:23:17Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50921804",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50925298,
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 275,
+      "created_at": "2026-12-16T20:07:25Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50925298",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50922254,
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "score": 216,
+      "created_at": "2026-12-16T16:53:55Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50922254",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50927560,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 213,
+      "created_at": "2026-12-16T23:02:25Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50927560",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50921838,
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "score": 204,
+      "created_at": "2026-12-16T16:24:50Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50921838",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars_today": 620,
+      "total_stars": 10370,
+      "language": "JavaScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars_today": 825,
+      "total_stars": 2712,
+      "language": "Rust",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars_today": 2118,
+      "total_stars": 108927,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars_today": 753,
+      "total_stars": 71574,
+      "language": "HTML",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 1313,
+      "total_stars": 349902,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars_today": 2614,
+      "total_stars": 18220,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "stars_today": 523,
+      "total_stars": 1955,
+      "language": "C#",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars_today": 1040,
+      "total_stars": 14935,
+      "language": "Rust",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "stars_today": 173,
+      "total_stars": 11004,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
