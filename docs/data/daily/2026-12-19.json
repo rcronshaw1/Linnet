@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:55:55.607822+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 9,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50953587,
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "score": 643,
+          "created_at": "2026-12-18T16:33:12Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50953587",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50948647,
+          "title": "Lies, damned lies, and AI benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "score": 509,
+          "created_at": "2026-12-18T08:44:07Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50948647",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50957517,
+          "title": "Muse Glimmer 1.5",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "score": 411,
+          "created_at": "2026-12-18T21:24:54Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50957517",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50950472,
+          "title": "Ask HN: Should HN have its own /meet page?",
+          "url": "",
+          "score": 337,
+          "created_at": "2026-12-18T12:25:18Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50950472",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50960304,
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "score": 189,
+          "created_at": "2026-12-19T01:45:19Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50960304",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50954030,
+          "title": "Ask HN: What is the point of LICENCE in the AI age?",
+          "url": "",
+          "score": 157,
+          "created_at": "2026-12-18T16:59:32Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50954030",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50956920,
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "score": 136,
+          "created_at": "2026-12-18T20:30:37Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50956920",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50955160,
+          "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "score": 110,
+          "created_at": "2026-12-18T18:16:57Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50955160",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 8
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "stars_today": 1243,
+          "total_stars": 352206,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "stars_today": 677,
+          "total_stars": 4211,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "description": "OpenAI Plugins",
+          "stars_today": 1136,
+          "total_stars": 12073,
+          "language": "JavaScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "php/php-src",
+          "url": "https://github.com/php/php-src",
+          "description": "The PHP Interpreter",
+          "stars_today": 24,
+          "total_stars": 42002,
+          "language": "C",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "stars_today": 718,
+          "total_stars": 6647,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "stars_today": 719,
+          "total_stars": 65888,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "stars_today": 1184,
+          "total_stars": 73705,
+          "language": "HTML",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "stars_today": 712,
+          "total_stars": 340518,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "unitycatalog/unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "description": "Open, Multi-modal Catalog for Data & AI",
+          "stars_today": 68,
+          "total_stars": 4085,
+          "language": "Java",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 9,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 131
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 50953587,
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 643,
+      "created_at": "2026-12-18T16:33:12Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50953587",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50948647,
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "score": 509,
+      "created_at": "2026-12-18T08:44:07Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50948647",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50957517,
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "score": 411,
+      "created_at": "2026-12-18T21:24:54Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50957517",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50950472,
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "",
+      "score": 337,
+      "created_at": "2026-12-18T12:25:18Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50950472",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 189,
+      "created_at": "2026-12-19T01:45:19Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50960304",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50954030,
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "",
+      "score": 157,
+      "created_at": "2026-12-18T16:59:32Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50954030",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50956920,
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "score": 136,
+      "created_at": "2026-12-18T20:30:37Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50956920",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50955160,
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "score": 110,
+      "created_at": "2026-12-18T18:16:57Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50955160",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 1243,
+      "total_stars": 352206,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars_today": 677,
+      "total_stars": 4211,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars_today": 1136,
+      "total_stars": 12073,
+      "language": "JavaScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "stars_today": 24,
+      "total_stars": 42002,
+      "language": "C",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars_today": 718,
+      "total_stars": 6647,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars_today": 719,
+      "total_stars": 65888,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars_today": 1184,
+      "total_stars": 73705,
+      "language": "HTML",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars_today": 712,
+      "total_stars": 340518,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "stars_today": 68,
+      "total_stars": 4085,
+      "language": "Java",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
