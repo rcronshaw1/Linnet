@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:48:57.160701+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 3,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 51002442,
+          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "score": 1699,
+          "created_at": "2026-12-22T06:05:14Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51002442",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51008586,
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "score": 1411,
+          "created_at": "2026-12-22T15:58:09Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51008586",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51004044,
+          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+          "url": "",
+          "score": 1268,
+          "created_at": "2026-12-22T09:36:14Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51004044",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51011848,
+          "title": "I do not consent to be governed by AI corporations",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+          "score": 430,
+          "created_at": "2026-12-22T19:28:08Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51011848",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51012951,
+          "title": "OpenRouter Introduces \"Verified ZDR\"",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "score": 422,
+          "created_at": "2026-12-22T20:33:31Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51012951",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51012173,
+          "title": "Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "score": 340,
+          "created_at": "2026-12-22T19:47:35Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51012173",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51016411,
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "",
+          "score": 321,
+          "created_at": "2026-12-23T00:28:03Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51016411",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51010557,
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "url": "",
+          "score": 312,
+          "created_at": "2026-12-22T18:00:00Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51010557",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51014479,
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing/",
+          "score": 229,
+          "created_at": "2026-12-22T22:02:33Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51014479",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51013474,
+          "title": "AI is worse for the climate than previously known",
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "score": 228,
+          "created_at": "2026-12-22T21:02:33Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51013474",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 10
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "stars_today": 2518,
+          "total_stars": 9377,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "stars_today": 2312,
+          "total_stars": 8429,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "stars_today": 568,
+          "total_stars": 12252,
+          "language": "C++",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "description": "Agent Skills for Google products and technologies",
+          "stars_today": 117,
+          "total_stars": 26817,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "stars_today": 828,
+          "total_stars": 54315,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "stars_today": 838,
+          "total_stars": 42609,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "description": "the LLM vulnerability scanner",
+          "stars_today": 1025,
+          "total_stars": 12630,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "google-research/harness2",
+          "url": "https://github.com/google-research/harness2",
+          "description": "",
+          "stars_today": 510,
+          "total_stars": 32603,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "stars_today": 63,
+          "total_stars": 60095,
+          "language": "Go",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 3,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 100
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 51002442,
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1699,
+      "created_at": "2026-12-22T06:05:14Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51002442",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1411,
+      "created_at": "2026-12-22T15:58:09Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51008586",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "",
+      "score": 1268,
+      "created_at": "2026-12-22T09:36:14Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51004044",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51011848,
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "score": 430,
+      "created_at": "2026-12-22T19:28:08Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51011848",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51012951,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 422,
+      "created_at": "2026-12-22T20:33:31Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51012951",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51012173,
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "score": 340,
+      "created_at": "2026-12-22T19:47:35Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51012173",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "",
+      "score": 321,
+      "created_at": "2026-12-23T00:28:03Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51010557,
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "",
+      "score": 312,
+      "created_at": "2026-12-22T18:00:00Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51010557",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51014479,
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 229,
+      "created_at": "2026-12-22T22:02:33Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51014479",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51013474,
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "score": 228,
+      "created_at": "2026-12-22T21:02:33Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51013474",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars_today": 2518,
+      "total_stars": 9377,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars_today": 2312,
+      "total_stars": 8429,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars_today": 568,
+      "total_stars": 12252,
+      "language": "C++",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars_today": 117,
+      "total_stars": 26817,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars_today": 828,
+      "total_stars": 54315,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars_today": 838,
+      "total_stars": 42609,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "stars_today": 1025,
+      "total_stars": 12630,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "stars_today": 510,
+      "total_stars": 32603,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars_today": 63,
+      "total_stars": 60095,
+      "language": "Go",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
