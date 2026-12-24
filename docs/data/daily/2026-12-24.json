@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:52:00.077941+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 3,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 51020354,
+          "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "url": "",
+          "score": 520,
+          "created_at": "2026-12-23T08:57:45Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51020354",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51019176,
+          "title": "Moonshot Kimi 3.2 Flash",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "score": 500,
+          "created_at": "2026-12-23T06:27:34Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51019176",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51026332,
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "score": 394,
+          "created_at": "2026-12-23T17:46:50Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51026332",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51023701,
+          "title": "GLM-5.4 Weights Released",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "score": 337,
+          "created_at": "2026-12-23T14:42:01Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51023701",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51023153,
+          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+          "url": "https://yle.fi/a/74-20263893",
+          "score": 321,
+          "created_at": "2026-12-23T14:00:19Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51023153",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51022963,
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "score": 315,
+          "created_at": "2026-12-23T13:43:24Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51022963",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51028704,
+          "title": "Ask HN: Books where one page holds what took you years to learn?",
+          "url": "",
+          "score": 250,
+          "created_at": "2026-12-23T20:49:18Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51028704",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51030851,
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "score": 216,
+          "created_at": "2026-12-23T23:51:07Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51030851",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51022760,
+          "title": "The great AI freakout is coming",
+          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+          "score": 192,
+          "created_at": "2026-12-23T13:24:42Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51022760",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51028083,
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "score": 146,
+          "created_at": "2026-12-23T19:56:25Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51028083",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 10
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "stars_today": 14,
+          "total_stars": 29698,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "pydantic/pydantic",
+          "url": "https://github.com/pydantic/pydantic",
+          "description": "Data validation using Python type hints",
+          "stars_today": 34,
+          "total_stars": 30271,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "apache/kafka",
+          "url": "https://github.com/apache/kafka",
+          "description": "Apache Kafka - A distributed event streaming platform",
+          "stars_today": 17,
+          "total_stars": 34490,
+          "language": "Java",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "solidjs/solid",
+          "url": "https://github.com/solidjs/solid",
+          "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+          "stars_today": 1,
+          "total_stars": 37230,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "sveltejs/svelte",
+          "url": "https://github.com/sveltejs/svelte",
+          "description": "web development for the rest of us",
+          "stars_today": 24,
+          "total_stars": 90272,
+          "language": "JavaScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "golang/go",
+          "url": "https://github.com/golang/go",
+          "description": "The Go programming language",
+          "stars_today": 45,
+          "total_stars": 138440,
+          "language": "Go",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "dmlc/xgboost",
+          "url": "https://github.com/dmlc/xgboost",
+          "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+          "stars_today": 5,
+          "total_stars": 29200,
+          "language": "C++",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "stars_today": 55,
+          "total_stars": 99456,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "n8n-io/n8n",
+          "url": "https://github.com/n8n-io/n8n",
+          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+          "stars_today": 139,
+          "total_stars": 215229,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 3,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 105
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 51020354,
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "",
+      "score": 520,
+      "created_at": "2026-12-23T08:57:45Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51020354",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51019176,
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "score": 500,
+      "created_at": "2026-12-23T06:27:34Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51019176",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 394,
+      "created_at": "2026-12-23T17:46:50Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51026332",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51023701,
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "score": 337,
+      "created_at": "2026-12-23T14:42:01Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51023701",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51023153,
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "score": 321,
+      "created_at": "2026-12-23T14:00:19Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51023153",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51022963,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 315,
+      "created_at": "2026-12-23T13:43:24Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51022963",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51028704,
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "",
+      "score": 250,
+      "created_at": "2026-12-23T20:49:18Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51028704",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "score": 216,
+      "created_at": "2026-12-23T23:51:07Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51030851",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51022760,
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "score": 192,
+      "created_at": "2026-12-23T13:24:42Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51022760",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51028083,
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "score": 146,
+      "created_at": "2026-12-23T19:56:25Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51028083",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "stars_today": 14,
+      "total_stars": 29698,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "stars_today": 34,
+      "total_stars": 30271,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "stars_today": 17,
+      "total_stars": 34490,
+      "language": "Java",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "stars_today": 1,
+      "total_stars": 37230,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "stars_today": 24,
+      "total_stars": 90272,
+      "language": "JavaScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "stars_today": 45,
+      "total_stars": 138440,
+      "language": "Go",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "stars_today": 5,
+      "total_stars": 29200,
+      "language": "C++",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "stars_today": 55,
+      "total_stars": 99456,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "stars_today": 139,
+      "total_stars": 215229,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
