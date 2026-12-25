@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:43:27.573648+00:00",
+  "sections_ordered": [
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 11,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 51036170,
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "score": 1148,
+          "created_at": "2026-12-24T11:33:09Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51036170",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51043148,
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "url": "https://calif.io/research/airdrop",
+          "score": 228,
+          "created_at": "2026-12-24T21:42:31Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51043148",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51037432,
+          "title": "Loyal Puli 1.5",
+          "url": "https://loyal.ai/puli1.5",
+          "score": 146,
+          "created_at": "2026-12-24T13:33:24Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51037432",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51042923,
+          "title": "Tell HN: Merry Christmas",
+          "url": "",
+          "score": 125,
+          "created_at": "2026-12-24T21:21:53Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51042923",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51039208,
+          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+          "url": "",
+          "score": 124,
+          "created_at": "2026-12-24T15:58:39Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51039208",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51043481,
+          "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+          "score": 102,
+          "created_at": "2026-12-24T22:16:21Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51043481",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 6
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "stars_today": 1251,
+          "total_stars": 170476,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "stars_today": 560,
+          "total_stars": 9571,
+          "language": "JavaScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "description": "Agent Skills for Google products and technologies",
+          "stars_today": 267,
+          "total_stars": 27533,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "stars_today": 1669,
+          "total_stars": 12514,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "stars_today": 422,
+          "total_stars": 129504,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars_today": 3035,
+          "total_stars": 211553,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "stars_today": 986,
+          "total_stars": 10373,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "f/prompts.chat",
+          "url": "https://github.com/f/prompts.chat",
+          "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+          "stars_today": 127,
+          "total_stars": 181289,
+          "language": "MDX",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "stars_today": 450,
+          "total_stars": 102077,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 11,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 152
+  },
+  "quote_of_day": [],
+  "hitokoto": [],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "score": 1148,
+      "created_at": "2026-12-24T11:33:09Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51036170",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51043148,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "score": 228,
+      "created_at": "2026-12-24T21:42:31Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51043148",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51037432,
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "score": 146,
+      "created_at": "2026-12-24T13:33:24Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51037432",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51042923,
+      "title": "Tell HN: Merry Christmas",
+      "url": "",
+      "score": 125,
+      "created_at": "2026-12-24T21:21:53Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51042923",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51039208,
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "",
+      "score": 124,
+      "created_at": "2026-12-24T15:58:39Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51039208",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51043481,
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "score": 102,
+      "created_at": "2026-12-24T22:16:21Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51043481",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars_today": 1251,
+      "total_stars": 170476,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars_today": 560,
+      "total_stars": 9571,
+      "language": "JavaScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars_today": 267,
+      "total_stars": 27533,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars_today": 1669,
+      "total_stars": 12514,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars_today": 422,
+      "total_stars": 129504,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars_today": 3035,
+      "total_stars": 211553,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars_today": 986,
+      "total_stars": 10373,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "stars_today": 127,
+      "total_stars": 181289,
+      "language": "MDX",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars_today": 450,
+      "total_stars": 102077,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": []
+}
